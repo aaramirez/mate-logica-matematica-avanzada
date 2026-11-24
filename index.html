@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lógica matemática avanzada</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Ordinales y cardinales, ZFC a fondo, el universo construible, forcing e independencia de la hipótesis del continuo, teoría de modelos (ultraproductos, tipos, eliminación de cuantificadores), aritmética de Peano y teoría de la demostración, con las demostraciones completas de los teoremas centrales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="index">
+<header class="topbar"><a class="brand" href="index.html">Lógica matemática <b>avanzada</b></a><span class="eyebrow">Curso visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<header class="hero">
+  <span class="eyebrow">Curso visual e interactivo · Matemática</span>
+  <h1>Una pregunta de Cantor que la matemática demostró que no puede responder</h1>
+  <p class="lede">¿Hay un infinito entre los enteros y los reales? Cantor no pudo decidirlo, Gödel probó que no se puede refutar y Cohen que no se puede demostrar. Para entender por qué hace falta construir universos enteros de conjuntos, compararlos y fabricar otros nuevos. Este curso recorre esas construcciones (los ordinales, la jerarquía acumulativa, L y el forcing) y las herramientas de la teoría de modelos y de la demostración, con laboratorios donde los ordinales se apilan, los modelos se arman y las demostraciones se reducen.</p>
+</header>
+
+<section>
+  <h2>Cómo usar este curso</h2>
+  <div class="prose">
+    <p><b>Estado.</b> El curso está en preparación. La <a href="temario.html">tabla de contenido</a> ya tiene los 14 capítulos con sus secciones y sus laboratorios, y está en revisión.</p>
+    <p><b>Para quién es.</b> Para quien ya hizo Lógica y conjuntos (cardinalidad, Cantor, Schröder-Bernstein, los axiomas de Zermelo-Fraenkel y el lema de Zorn) y Sistemas numéricos (los axiomas de Peano y la inducción). Conviene haber leído Lógica simbólica: la sintaxis y la semántica de primer orden, la completitud y la compacidad, Löwenheim-Skolem básico y los teoremas de Gödel explicados están allí y aquí se usan. La computabilidad (máquinas de Turing, el problema de la parada) está en Teoría de la computación.</p>
+    <p><b>Cómo está hecho.</b> Un hilo recorre el curso: la hipótesis del continuo. Se plantea con los cardinales, se ve consistente dentro de L, se ve independiente con el forcing, y la teoría de modelos y la de la demostración muestran que la aritmética tiene sus propias preguntas indecidibles de verdad matemática, como Goodstein y Paris-Harrington. Los laboratorios dejan apilar ordinales, subir por la jerarquía V_α, armar condiciones de forcing, votar con un ultrafiltro y reducir una demostración paso a paso. Las prácticas usan Python, con algo de SymPy y de Lean en el navegador. Es un curso de cierre: no habilita otros nodos del grafo.</p>
+  </div>
+</section>
+
+<details class="stage" id="temario" open><summary><h2><span class="pn">Empieza aquí</span> Tabla de contenido</h2></summary>
+  <div class="mods">
+    <a class="mod" href="temario.html"><span class="n">≡</span><b>Tabla de contenido</b><p>Cada capítulo con sus secciones y sus laboratorios.</p></a>
+  </div>
+</details>
+
+<details class="stage" id="parte-1" open><summary><h2><span class="pn">Parte 1</span> Ordinales y cardinales</h2><span class="cuenta" data-etapa-cuenta="1"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="ordinales"><span class="n">01</span><b>Ordinales, inducción y recursión transfinitas</b><p>Los ordinales de von Neumann, la clasificación de los buenos órdenes y cómo definir y demostrar a lo largo de una sucesión transfinita.</p></div>
+    <div class="mod soon" data-id="aritmetica-ordinal"><span class="n">02</span><b>Aritmética ordinal y la forma normal de Cantor</b><p>Suma, producto y potencia de ordinales, que no conmutan, la forma normal de Cantor y el ordinal ε₀.</p></div>
+    <div class="mod soon" data-id="cardinales-y-cofinalidad"><span class="n">03</span><b>Cardinales, los álefs y la cofinalidad</b><p>Los cardinales como ordinales iniciales, la jerarquía de los álefs, la aritmética cardinal con elección y el teorema de König.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-2" open><summary><h2><span class="pn">Parte 2</span> ZFC a fondo y el universo construible</h2><span class="cuenta" data-etapa-cuenta="2"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="jerarquia-acumulativa"><span class="n">04</span><b>La jerarquía acumulativa y el axioma de fundación</b><p>El universo V como unión de las etapas V_α, el rango de un conjunto, la fundación y el principio de reflexión.</p></div>
+    <div class="mod soon" data-id="modelos-de-zfc"><span class="n">05</span><b>Modelos de la teoría de conjuntos y absolutez</b><p>Modelos transitivos, el colapso de Mostowski, qué fórmulas significan lo mismo dentro y fuera de un modelo, y los cardinales inaccesibles.</p></div>
+    <div class="mod soon" data-id="universo-construible"><span class="n">06</span><b>El universo construible L</b><p>La jerarquía de lo definible, el modelo mínimo de Gödel y la demostración de que en L valen el axioma de elección y la hipótesis del continuo generalizada.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-3" open><summary><h2><span class="pn">Parte 3</span> Forcing e independencia</h2><span class="cuenta" data-etapa-cuenta="3"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="forcing"><span class="n">07</span><b>Forcing: condiciones, filtros genéricos y extensiones</b><p>Órdenes de condiciones, filtros genéricos, nombres y la extensión M[G], con el teorema fundamental del forcing.</p></div>
+    <div class="mod soon" data-id="independencia-del-continuo"><span class="n">08</span><b>La independencia de la hipótesis del continuo</b><p>Agregar ℵ₂ reales de Cohen sin colapsar cardinales: Con(ZFC + ¬HC), y lo que vino después.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-4" open><summary><h2><span class="pn">Parte 4</span> Teoría de modelos</h2><span class="cuenta" data-etapa-cuenta="4"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="subestructuras-elementales"><span class="n">09</span><b>Subestructuras elementales y los teoremas de Löwenheim-Skolem</b><p>Cuándo una estructura es elemental en otra, el criterio de Tarski-Vaught, cadenas elementales y la versión fuerte de Löwenheim-Skolem.</p></div>
+    <div class="mod soon" data-id="ultraproductos"><span class="n">10</span><b>Ultrafiltros, ultraproductos y el teorema de Łoś</b><p>Votar con un ultrafiltro, el ultraproducto de estructuras, el teorema de Łoś y una demostración nueva de la compacidad.</p></div>
+    <div class="mod soon" data-id="tipos-y-saturacion"><span class="n">11</span><b>Tipos, saturación y omisión de tipos</b><p>Los tipos como descripciones completas de un elemento posible, los modelos que los realizan todos y los que omiten algunos.</p></div>
+    <div class="mod soon" data-id="eliminacion-de-cuantificadores"><span class="n">12</span><b>Eliminación de cuantificadores: órdenes, cuerpos y geometría</b><p>Teorías en las que toda fórmula equivale a una sin cuantificadores, con los cuerpos algebraicamente cerrados y los reales cerrados como ejemplos centrales.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-5" open><summary><h2><span class="pn">Parte 5</span> Aritmética y teoría de la demostración</h2><span class="cuenta" data-etapa-cuenta="5"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="aritmetica-y-definibilidad"><span class="n">13</span><b>Aritmética de Peano, funciones recursivas y definibilidad</b><p>Las funciones recursivas representadas en PA, la jerarquía aritmética, el lema diagonal, Tarski, Löb y los modelos no estándar.</p></div>
+    <div class="mod soon" data-id="teoria-de-la-demostracion"><span class="n">14</span><b>Teoría de la demostración: Gentzen, ε₀ y verdades que PA no alcanza</b><p>La consistencia de PA por inducción hasta ε₀, el análisis ordinal y dos teoremas combinatorios verdaderos que PA no demuestra.</p></div>
+  </div>
+</details>
+
+
+
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Curso abierto de aaramirez.github.io.</span><span>Sitio publicado: <a href="https://github.com/aaramirez/mate-logica-matematica-avanzada" target="_blank" rel="noopener">github.com/aaramirez/mate-logica-matematica-avanzada</a></span></footer>
+</div>
+<script src="assets/lab.js"></script>
+</body>
+</html>
